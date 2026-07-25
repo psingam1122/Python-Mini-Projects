@@ -28,39 +28,7 @@ orders = [
         "reason": ""
     }
 ]
-{
-    "totalFailures": 3,
-    "failedAmount": 1500,
-
-    "failureByService": {
-        "PAYMENT": {
-            "count": 2,
-            "amount": 1200,
-            "orders": [
-                {
-                    "orderId": "ORD101",
-                    "reason": "Card Declined"
-                },
-                {
-                    "orderId": "ORD103",
-                    "reason": "Timeout"
-                }
-            ]
-        },
-
-        "INVENTORY": {
-            "count": 1,
-            "amount": 300,
-            "orders": [
-                {
-                    "orderId": "ORD102",
-                    "reason": "Out of Stock"
-                }
-            ]
-        }
-    }
-}
-
+  
 summary={
     "totalFailures":0,
     "failedAmount":0,

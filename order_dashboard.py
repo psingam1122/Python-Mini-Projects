@@ -28,42 +28,6 @@ orders = [
         "reason": "Timeout"
     }
 ]
-{
-    "totalOrders": 4,
-    "totalRevenue": 2500,
-
-    "statusCount": {
-        "FAILED": 2,
-        "COMPLETED": 2
-    },
-
-    "failedOrders": [
-        {
-            "orderId": "ORD101",
-            "reason": "Payment Error"
-        },
-        {
-            "orderId": "ORD104",
-            "reason": "Timeout"
-        }
-    ],
-
-    "customerSummary": {
-        "Alice": {
-            "totalOrders": 2,
-            "totalAmount": 800
-        },
-        "Bob": {
-            "totalOrders": 1,
-            "totalAmount": 1000
-        },
-        "Charlie": {
-            "totalOrders": 1,
-            "totalAmount": 700
-        }
-    }
-}
-
 summary={
     "totalOrders":0,
     "totalRevenue":0,
